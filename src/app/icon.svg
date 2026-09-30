@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240">
+  <rect width="300" height="240" fill="#A9E11D"/>
+  <g transform="translate(0 -2) scale(1)">
+    
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240">
+  <defs>
+    <clipPath id="bubbleClip">
+      <ellipse cx="150" cy="105" rx="120" ry="88"/>
+    </clipPath>
+  </defs>
+
+  <!-- 拟声短线 -->
+  <path d="M62 34 q22 -14 42 -10" fill="none" stroke="#141414" stroke-width="11" stroke-linecap="round"/>
+  <path d="M238 176 l34 -16" fill="none" stroke="#141414" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- 气泡尾巴（与气泡主体相连，描边自然衔接） -->
+  <path d="M246 148 q44 6 10 44 q-22 24 -24 -10 q-1 -20 14 -34 z" fill="#ffffff" stroke="#141414" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- 气泡主体 -->
+  <ellipse cx="150" cy="105" rx="120" ry="88" fill="#ffffff" stroke="#141414" stroke-width="11"/>
+
+  <!-- 气泡内顶部网点帽 -->
+  <g clip-path="url(#bubbleClip)">
+    <path d="M40 78 Q150 8 260 78 L260 0 L40 0 z" fill="#A9E11D"/>
+    <g fill="#ffffff" opacity="0.85">
+      <circle cx="36" cy="10" r="4.2"/><circle cx="58" cy="10" r="4.2"/><circle cx="80" cy="10" r="4.2"/><circle cx="102" cy="10" r="4.2"/><circle cx="124" cy="10" r="4.2"/><circle cx="146" cy="10" r="4.2"/><circle cx="168" cy="10" r="4.2"/><circle cx="190" cy="10" r="4.2"/><circle cx="212" cy="10" r="4.2"/><circle cx="234" cy="10" r="4.2"/><circle cx="256" cy="10" r="4.2"/><circle cx="278" cy="10" r="4.2"/><circle cx="300" cy="10" r="4.2"/><circle cx="322" cy="10" r="4.2"/><circle cx="344" cy="10" r="4.2"/><circle cx="366" cy="10" r="4.2"/><circle cx="47" cy="27" r="4.2"/><circle cx="69" cy="27" r="4.2"/><circle cx="91" cy="27" r="4.2"/><circle cx="113" cy="27" r="4.2"/><circle cx="135" cy="27" r="4.2"/><circle cx="157" cy="27" r="4.2"/><circle cx="179" cy="27" r="4.2"/><circle cx="201" cy="27" r="4.2"/><circle cx="223" cy="27" r="4.2"/><circle cx="245" cy="27" r="4.2"/><circle cx="267" cy="27" r="4.2"/><circle cx="289" cy="27" r="4.2"/><circle cx="311" cy="27" r="4.2"/><circle cx="333" cy="27" r="4.2"/><circle cx="355" cy="27" r="4.2"/><circle cx="377" cy="27" r="4.2"/><circle cx="36" cy="44" r="4.2"/><circle cx="58" cy="44" r="4.2"/><circle cx="80" cy="44" r="4.2"/><circle cx="102" cy="44" r="4.2"/><circle cx="124" cy="44" r="4.2"/><circle cx="146" cy="44" r="4.2"/><circle cx="168" cy="44" r="4.2"/><circle cx="190" cy="44" r="4.2"/><circle cx="212" cy="44" r="4.2"/><circle cx="234" cy="44" r="4.2"/><circle cx="256" cy="44" r="4.2"/><circle cx="278" cy="44" r="4.2"/><circle cx="300" cy="44" r="4.2"/><circle cx="322" cy="44" r="4.2"/><circle cx="344" cy="44" r="4.2"/><circle cx="366" cy="44" r="4.2"/><circle cx="47" cy="61" r="4.2"/><circle cx="69" cy="61" r="4.2"/><circle cx="91" cy="61" r="4.2"/><circle cx="113" cy="61" r="4.2"/><circle cx="135" cy="61" r="4.2"/><circle cx="157" cy="61" r="4.2"/><circle cx="179" cy="61" r="4.2"/><circle cx="201" cy="61" r="4.2"/><circle cx="223" cy="61" r="4.2"/><circle cx="245" cy="61" r="4.2"/><circle cx="267" cy="61" r="4.2"/><circle cx="289" cy="61" r="4.2"/><circle cx="311" cy="61" r="4.2"/><circle cx="333" cy="61" r="4.2"/><circle cx="355" cy="61" r="4.2"/><circle cx="377" cy="61" r="4.2"/><circle cx="36" cy="78" r="4.2"/><circle cx="58" cy="78" r="4.2"/><circle cx="80" cy="78" r="4.2"/><circle cx="102" cy="78" r="4.2"/><circle cx="124" cy="78" r="4.2"/><circle cx="146" cy="78" r="4.2"/><circle cx="168" cy="78" r="4.2"/><circle cx="190" cy="78" r="4.2"/><circle cx="212" cy="78" r="4.2"/><circle cx="234" cy="78" r="4.2"/><circle cx="256" cy="78" r="4.2"/><circle cx="278" cy="78" r="4.2"/><circle cx="300" cy="78" r="4.2"/><circle cx="322" cy="78" r="4.2"/><circle cx="344" cy="78" r="4.2"/><circle cx="366" cy="78" r="4.2"/><circle cx="47" cy="95" r="4.2"/><circle cx="69" cy="95" r="4.2"/><circle cx="91" cy="95" r="4.2"/><circle cx="113" cy="95" r="4.2"/><circle cx="135" cy="95" r="4.2"/><circle cx="157" cy="95" r="4.2"/><circle cx="179" cy="95" r="4.2"/><circle cx="201" cy="95" r="4.2"/><circle cx="223" cy="95" r="4.2"/><circle cx="245" cy="95" r="4.2"/><circle cx="267" cy="95" r="4.2"/><circle cx="289" cy="95" r="4.2"/><circle cx="311" cy="95" r="4.2"/><circle cx="333" cy="95" r="4.2"/><circle cx="355" cy="95" r="4.2"/><circle cx="377" cy="95" r="4.2"/><circle cx="36" cy="112" r="4.2"/><circle cx="58" cy="112" r="4.2"/><circle cx="80" cy="112" r="4.2"/><circle cx="102" cy="112" r="4.2"/><circle cx="124" cy="112" r="4.2"/><circle cx="146" cy="112" r="4.2"/><circle cx="168" cy="112" r="4.2"/><circle cx="190" cy="112" r="4.2"/><circle cx="212" cy="112" r="4.2"/><circle cx="234" cy="112" r="4.2"/><circle cx="256" cy="112" r="4.2"/><circle cx="278" cy="112" r="4.2"/><circle cx="300" cy="112" r="4.2"/><circle cx="322" cy="112" r="4.2"/><circle cx="344" cy="112" r="4.2"/><circle cx="366" cy="112" r="4.2"/><circle cx="47" cy="129" r="4.2"/><circle cx="69" cy="129" r="4.2"/><circle cx="91" cy="129" r="4.2"/><circle cx="113" cy="129" r="4.2"/><circle cx="135" cy="129" r="4.2"/><circle cx="157" cy="129" r="4.2"/><circle cx="179" cy="129" r="4.2"/><circle cx="201" cy="129" r="4.2"/><circle cx="223" cy="129" r="4.2"/><circle cx="245" cy="129" r="4.2"/><circle cx="267" cy="129" r="4.2"/><circle cx="289" cy="129" r="4.2"/><circle cx="311" cy="129" r="4.2"/><circle cx="333" cy="129" r="4.2"/><circle cx="355" cy="129" r="4.2"/><circle cx="377" cy="129" r="4.2"/><circle cx="36" cy="146" r="4.2"/><circle cx="58" cy="146" r="4.2"/><circle cx="80" cy="146" r="4.2"/><circle cx="102" cy="146" r="4.2"/><circle cx="124" cy="146" r="4.2"/><circle cx="146" cy="146" r="4.2"/><circle cx="168" cy="146" r="4.2"/><circle cx="190" cy="146" r="4.2"/><circle cx="212" cy="146" r="4.2"/><circle cx="234" cy="146" r="4.2"/><circle cx="256" cy="146" r="4.2"/><circle cx="278" cy="146" r="4.2"/><circle cx="300" cy="146" r="4.2"/><circle cx="322" cy="146" r="4.2"/><circle cx="344" cy="146" r="4.2"/><circle cx="366" cy="146" r="4.2"/><circle cx="47" cy="163" r="4.2"/><circle cx="69" cy="163" r="4.2"/><circle cx="91" cy="163" r="4.2"/><circle cx="113" cy="163" r="4.2"/><circle cx="135" cy="163" r="4.2"/><circle cx="157" cy="163" r="4.2"/><circle cx="179" cy="163" r="4.2"/><circle cx="201" cy="163" r="4.2"/><circle cx="223" cy="163" r="4.2"/><circle cx="245" cy="163" r="4.2"/><circle cx="267" cy="163" r="4.2"/><circle cx="289" cy="163" r="4.2"/><circle cx="311" cy="163" r="4.2"/><circle cx="333" cy="163" r="4.2"/><circle cx="355" cy="163" r="4.2"/><circle cx="377" cy="163" r="4.2"/><circle cx="36" cy="180" r="4.2"/><circle cx="58" cy="180" r="4.2"/><circle cx="80" cy="180" r="4.2"/><circle cx="102" cy="180" r="4.2"/><circle cx="124" cy="180" r="4.2"/><circle cx="146" cy="180" r="4.2"/><circle cx="168" cy="180" r="4.2"/><circle cx="190" cy="180" r="4.2"/><circle cx="212" cy="180" r="4.2"/><circle cx="234" cy="180" r="4.2"/><circle cx="256" cy="180" r="4.2"/><circle cx="278" cy="180" r="4.2"/><circle cx="300" cy="180" r="4.2"/><circle cx="322" cy="180" r="4.2"/><circle cx="344" cy="180" r="4.2"/><circle cx="366" cy="180" r="4.2"/>
+    </g>
+  </g>
+
+  <!-- 小鸡黑色呆毛 -->
+  <path d="M78 120 q-8 -30 26 -34 q26 -3 18 18 q-6 18 -26 20 q-12 1 -18 -4 z" fill="#141414"/>
+
+  <!-- 小鸡身体 -->
+  <path d="M70 128
+           q-2 -52 40 -62
+           q22 -5 40 0
+           q42 10 40 62
+           q-1 34 -40 36
+           h-40
+           q-39 -2 -40 -36 z"
+        fill="#ffffff" stroke="#141414" stroke-width="9" stroke-linejoin="round"/>
+
+  <!-- 腮红 -->
+  <ellipse cx="103" cy="130" rx="15" ry="11" fill="#FFB347" opacity="0.9"/>
+  <ellipse cx="197" cy="130" rx="15" ry="11" fill="#FFB347" opacity="0.9"/>
+
+  <!-- 眼睛 -->
+  <ellipse cx="121" cy="116" rx="7.5" ry="11" fill="#141414"/>
+  <ellipse cx="179" cy="116" rx="7.5" ry="11" fill="#141414"/>
+
+  <!-- 嘴 -->
+  <path d="M137 124 q13 -7 26 0" fill="none" stroke="#141414" stroke-width="8" stroke-linecap="round"/>
+</svg>
+  </g>
+</svg>
