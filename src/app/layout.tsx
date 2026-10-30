@@ -3,6 +3,7 @@ import './globals.css';
 import { BRAND, OG_IMAGE_URL, SITE_URL } from '@/lib/site';
 import { fontDisplay, fontRound, fontSans } from '@/lib/fonts';
 import { BaiduTongji } from '@/components/baidu-tongji';
+import { RouteChangeTracker } from '@/components/route-change-tracker';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 
@@ -91,6 +92,7 @@ export default function RootLayout({
     >
       <body className="min-h-screen antialiased">
         <BaiduTongji />
+        <RouteChangeTracker />
         <Header />
         <main>{children}</main>
         <Footer />
