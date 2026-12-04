@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { ArrowRight, BookOpen, Bookmark, Bell, Eye, Zap } from 'lucide-react';
 import { buildMetadata } from '@/lib/seo';
-import { BRAND, LOGO_URL, SITE_URL } from '@/lib/site';
+import { APK_URL, BRAND, LOGO_URL, SITE_URL } from '@/lib/site';
 import { JsonLd } from '@/components/json-ld';
 import { DownloadButton } from '@/components/download-button';
 import { PhoneMockup } from '@/components/phone-mockup';
@@ -76,8 +76,7 @@ export default function HomePage() {
     operatingSystem: 'Android',
     applicationCategory: 'EntertainmentApplication',
     url: SITE_URL,
-    downloadUrl:
-      'https://bos.liao-hai.chat/manhua/%e5%8f%ad%e5%97%92%e6%bc%ab%e7%94%bb.apk',
+    downloadUrl: APK_URL,
     contentRating: 'General',
     inLanguage: 'zh-CN',
     description:
